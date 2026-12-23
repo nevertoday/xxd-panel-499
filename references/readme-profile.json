@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 499｜Flat-Fill Catalogue Grid: keeps the photo and distils its subject, details and textures on warm off-white into a Japanese illustrated-catalogue graphic. An outline-free flat colour-block motif with negative-space details balances a monochrome geometric line square on a right-offset crosshair grid, lifting a vivid photo-derived accent hue and black ink against the pale ground with clean margins and balanced whitespace. Specimen-card type in any language (simplified Chinese when used) pairs a concrete top-left title and English top-right word with a fresh archive number and factual note in the thin-bordered bottom bar. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-499 or asks for a Japanese catalogue graphic, flat-fill specimen card or line-grid poster from a photo.",
+  "short_description": "平涂线格图鉴：把照片提炼成暖白底上的无轮廓平涂主图与白描线格，排成日式图鉴卡片",
+  "zh-CN": {
+    "name": "平涂线格图鉴",
+    "tagline": "把照片提炼成暖白底上的无轮廓平涂主图与白描线格，配偏右十字栏线排成日式图鉴。",
+    "look": "上半留着原照片，拍摄时的真实风貌、细节和现场光影都保持不变。下半换成暖白底色上的日式图鉴插画：从照片里提炼主体、细部与纹理，概括为左方的有机色块主图与右下的单色几何线格，用无轮廓平涂、白描墨线与极细栏线绘制，让细部以底色留空叠压在实块之上，成实面与虚线的清晰对置；色相随照片而变，锁定高调鲜亮纯度，由浅底衬出单一限色与黑线的鲜明对比，洁净通透、明朗清新。版面以偏右十字网格为骨，重心落在偏左中段，由右下线格和细框底栏配重成非对称均衡，四周留出清楚页边距、图文不碰画边，下边只留极窄一线，下半图文与留白大致相当且疏朗留隙，空白处不添任何装饰。文字不限语种，用到中文时一律用简体：左上栏排取自照片具体物件、动作或地点的标题，右上并排英文词作陪衬，细框底栏排每张另起的档案编号与展签注释、不写感悟，字像标本卡上的字并随照片气质变化，透出清雅的现代编辑气息。",
+    "traits": [
+      "暖白底日式图鉴插画",
+      "无轮廓平涂与底色留空细部",
+      "单色白描几何线格",
+      "高调鲜亮限色与黑线对比",
+      "偏右十字网格与细框底栏",
+      "标本卡式标题与展签档案注"
+    ],
+    "good": [
+      "花果、枝叶和鸟虫等自带清晰轮廓与内部纹理的自然物象：对半切开的无花果、紫蓝鸢尾花、栖在枯枝上的蓝鸟、带脉络的大叶片",
+      "形态利落、细节好拆解的日用器物与手部动作：手冲咖啡与蓝釉杯、持折扇的侧影、陶土茶壶与茶杯、展开的纸伞",
+      "结构清楚、色彩明快的小型建筑、局部立面与交通工具：雪地红木屋、明黄墙面上的白百叶窗、红白缆车、靠墙的复古单车",
+      "主体与背景分明、带有一处鲜亮主色的晴朗照片，容易提炼出高调鲜亮的有机平涂与利落的几何线格"
+    ],
+    "poor": [
+      "杂物堆满、人群拥挤或主体与背景糊成一片的照片，难以提炼出清晰的有机色块主图与对应的几何线格",
+      "想保留暗黑压抑气氛、夜景浓重光影、写实明暗渐变或给色块加黑边描线的需求，画面锁定暖白浅底上的无轮廓高调平涂",
+      "想让图文满版出血碰边、在空白处添加装饰花纹，或不要网格栏线与展签底栏的需求",
+      "想配抒情感悟句子、多张复用同一档案编号，或用到中文时希望写成繁体的需求"
+    ]
+  },
+  "en": {
+    "name": "Flat-Fill Catalogue Grid",
+    "tagline": "Turns your photo into a warm off-white catalogue card pairing a flat colour motif with an ink line square.",
+    "look": "The upper half keeps the photograph just as it was taken, preserving its real light, texture and detail. The lower half becomes a Japanese illustrated-catalogue graphic on a warm off-white ground: the photo's subject, details and textures are distilled into an organic colour-block motif on the left and a monochrome geometric line square at the lower right, drawn with outline-free flat fills, monochrome ink linework and hairline grid rules so inner details cut across the solid block in ground-toned negative space, setting solid plane against hollow lines; hues follow the photo while locking into high-key vivid chroma, letting the pale ground lift sharp contrast between a single accent hue and black lines for a clean, translucent, bright and fresh look. Composed around a right-offset crosshair grid with visual weight resting left of centre, the main motif is balanced asymmetrically by the lower-right line square and thin-bordered bottom bar, with clear margins around all edges so nothing touches the border, only a hairline clearance along the bottom, graphics and empty space roughly equal across the lower half with open breathing room, and nothing decorative added to the blank areas. Lettering may be set in any language, using simplified characters whenever Chinese is chosen: a title naming a concrete object, action or place from the photo sits top left beside an English companion word top right, while the thin-bordered bottom bar carries a fresh archive number per image and a factual exhibition-label note without sentimental reflections, lettered like a specimen card adapting its mood to the photo in a crisp modern editorial aesthetic.",
+    "traits": [
+      "Warm off-white Japanese catalogue card",
+      "Outline-free flat fill and negative-space detail",
+      "Monochrome geometric ink-line square",
+      "Vivid single accent hue and black lines",
+      "Right-offset crosshair grid and bottom bar",
+      "Specimen-card title and archival label note"
+    ],
+    "good": [
+      "Natural specimens with crisp silhouettes and clear inner textures: halved figs, a purple iris, a bluebird on a bare branch, a veined leaf",
+      "Well-defined everyday objects and simple actions with readable geometry: coffee pouring into a blue cup, a woman holding a folding fan, a clay teapot, an open paper umbrella",
+      "Cleanly structured small buildings, facade details and vehicles in bright colour: a red cabin in snow, white shutters on a yellow wall, a red cable car, a bicycle against a pale wall",
+      "Bright, uncluttered photos with clear figure-ground separation and one vivid colour that lifts cleanly into a high-key flat motif and crisp line square"
+    ],
+    "poor": [
+      "Crowded scenes, cluttered piles or muddy low-contrast frames where subject, details and geometry cannot be cleanly separated",
+      "Dark, moody or night photos meant to keep heavy shading, realistic colour gradients or dark outlines around filled shapes, since the graphic stays high-key and outline-free on warm off-white",
+      "Requests for full-bleed edge-to-edge artwork, ornaments in the empty space, or a layout without crosshair grid rules and a bottom label bar",
+      "Requests for sentimental reflections, reused archive numbers across a series, or traditional Chinese characters when Chinese text is chosen"
+    ]
+  },
+  "ja": {
+    "name": "平塗りと格子線の図鑑",
+    "tagline": "写真を暖白の地に輪郭なしの平塗り主図と白描の線格子へ整え、右寄りの十字罫線で和風の図鑑カードに組みます。",
+    "look": "上半分は撮られたままの写真で、自然な光や質感、細部がそのまま残ります。下半分は暖かみのある白地に組む和風の図鑑イラストになり、写真の主体や細部、質感を左側の有機的な色面の主図と右下の単色幾何学の線格子へと整理し、輪郭線のない平塗り、白描の墨線、極細の欄線で描き分けて、実体の色面に地色の抜きで細部を重ねることで実面と線の対比をくっきり立てます。色相は写真に沿って変わりつつ高調で鮮やかな彩度に整え、淡い地が限られた単一のアクセント色と黒線の対比をすっきりと引き立て、澄んで明朗な清々しさを保ちます。右寄りの十字グリッドを骨格に重心を左中ほどへ置き、右下の線格子と細枠の底欄で非対称の釣り合いを取り、周囲に確かな余白を設けて図も文字も縁に触れさせず、下辺だけごく細い空きを残して図と余白をほぼ均等に風通しよく保ち、空白には装飾を足しません。文字は言語を問わず中国語を使うときは簡体字に統一し、左上欄には写真に写る物・動作・場所から取った見出し、右上には対になる英単語を並べて、底欄には写真ごとに新しいアーカイブ番号と感想を交えない展示ラベル風の注釈を置き、標本カードのように写真の気分へ寄り添う清雅な現代エディトリアルに仕上げます。",
+    "traits": [
+      "暖白の地に組む和風の図鑑カード",
+      "輪郭なしの平塗りと地色抜きの細部",
+      "単色白描の幾何学線格子",
+      "鮮やかな単一アクセント色と黒線の対比",
+      "右寄り十字グリッドと細枠の底欄",
+      "標本カード風の見出しとアーカイブ注釈"
+    ],
+    "good": [
+      "輪郭と内部の模様がはっきりした草花・果実・小動物：二つ割りのイチジク、紫のアヤメ、枯れ枝の青い小鳥、葉脈の美しい大葉",
+      "形が明快で細部を線格子へ分解しやすい日用品や所作：青い器へ注ぐハンドドリップ珈琲、扇子を持つ横顔、急須と湯呑み、開いた和傘",
+      "構造と色が際立つ小さな建物や壁面、乗り物：雪原の赤い小屋、黄色い壁の白い鎧戸、赤いロープウェイ、壁際の自転車",
+      "背景と主体がすっきり分かれ、鮮やかな主色を含む明るい写真（高調の平塗りと明快な線格子に映えます）"
+    ],
+    "poor": [
+      "物が雑然と詰まった写真、人混み、主体と背景が溶け合って見分けにくい写真（色面の主図と幾何学の線格子に整理しにくくなります）",
+      "暗く重い雰囲気や夜景の陰影、写実的な階調、色面の黒い輪郭線を残したい場合（暖白の地・輪郭なしの高調平塗りに限られます）",
+      "画面端まで裁ち落としたい、余白に飾りを足したい、十字の欄線や底欄を外したい場合",
+      "感傷的な言葉を添えたい、複数枚で同じアーカイブ番号を使い回したい、中国語を繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "평칠 격자선 도감",
+    "tagline": "사진을 따뜻한 백색 바탕의 무윤곽 평칠 주도와 백묘 선격자로 정리해, 오른쪽으로 치우친 십자 괘선의 일본풍 도감 카드로 엮습니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라서 촬영 당시의 자연광과 질감, 세부가 온전히 남습니다. 아래쪽은 따뜻한 백색 바탕 위에 펼치는 일본풍 도감 일러스트로 바뀌어, 사진 속 주체와 세부, 결을 왼쪽의 유기적인 색면 주도와 오른쪽 아래의 단색 기하학 선격자로 간추리고, 윤곽선 없는 평칠과 백묘 먹선, 아주 가는 칸선으로 그려 실체 색면 위에 바탕색 비움으로 세부를 겹쳐 실면과 선의 또렷한 대조를 세웁니다. 색조는 사진을 따르되 밝고 선명한 채도로 고정해 옅은 바탕이 한정된 단일 강조색과 검은 선의 강한 대비를 깨끗하고 투명하며 상쾌하게 끌어올립니다. 오른쪽으로 치우친 십자 격자 판면을 뼈대로 무게중심을 왼쪽 중간에 두고 오른쪽 아래 선격자와 가는 테두리 하단 바로 비대칭 균형을 이루며, 둘레에 또렷한 여백을 남겨 그림과 글자가 화면 끝에 닿지 않게 하고 아래쪽만 아주 얇은 틈을 두어 그림과 여백이 비슷하게 숨 쉬게 하되 빈자리에는 어떤 장식도 넣지 않습니다. 글자는 언어를 가리지 않고 중국어를 쓸 때는 간체자로 통일하며, 왼쪽 위 칸에는 사진 속 사물·동작·장소에서 딴 제목을, 오른쪽 위에는 짝을 이루는 영단어를 나란히 두고, 하단 바에는 사진마다 새로 붙인 아카이브 번호와 감상 없는 전시 라벨 주석을 담아 표본 카드처럼 사진의 결에 어우러지는 단정한 현대 에디토리얼 미감을 완성합니다.",
+    "traits": [
+      "따뜻한 백색 바탕의 일본풍 도감",
+      "무윤곽 평칠과 바탕색 비움 세부",
+      "단색 백묘 기하학 선격자",
+      "선명한 단일 강조색과 검은 선 대비",
+      "오른쪽 치우친 십자 격자와 하단 바",
+      "표본 카드식 제목과 전시 아카이브 주석"
+    ],
+    "good": [
+      "윤곽과 내부 무늬가 또렷한 꽃과 과일, 작은 생물: 반으로 가른 무화과, 보라색 붓꽃, 마른 가지 위의 파란 새, 잎맥이 선명한 큰 잎",
+      "형태가 깔끔하고 세부를 선격자로 풀어내기 좋은 일상 기물과 동작: 푸른 잔에 따르는 핸드드립 커피, 접부채를 든 옆모습, 도자기 찻주전자, 펼친 종이우산",
+      "구조가 명쾌하고 색이 밝은 작은 건물과 벽면, 탈것: 눈밭의 빨간 오두막, 노란 벽의 흰 덧문, 빨간 케이블카, 벽 앞의 빈티지 자전거",
+      "주체와 배경이 깔끔하게 나뉘고 선명한 주색이 살아 있는 밝은 사진(고채도 평칠 주도와 산뜻한 선격자로 잘 옮겨집니다)"
+    ],
+    "poor": [
+      "잡동사니가 가득하거나 인파가 몰렸거나 주체와 배경이 뒤섞여 경계가 흐린 사진(유기적 색면과 기하학 선격자로 정리하기 어렵습니다)",
+      "어둡고 무거운 분위기, 야경의 깊은 그림자, 사실적인 명암 그라데이션이나 색면 외곽 검은 선을 유지하고 싶은 경우(따뜻한 백색 바탕의 밝은 무윤곽 평칠로 고정됩니다)",
+      "그림을 가장자리 끝까지 채우거나 빈 여백에 장식 무늬를 넣고, 십자 칸선과 하단 주석 바를 빼고 싶은 경우",
+      "감성적인 소감 문구를 쓰거나 여러 장에 같은 아카이브 번호를 반복하거나, 중국어를 번체자로 적고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "دليل التلوين المسطّح وشبكة الخطوط",
+    "tagline": "يحوّل صورتك على أرضية بيضاء دافئة إلى بطاقة دليل يابانية تجمع كتلة لونية مسطّحة بلا محيط ومربّع خطوط أحادي.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية كما التُقطت، بما فيها من ضوء طبيعي وملمس وتفاصيل حقيقية. ويتحوّل النصف السفلي إلى رسم دليل مصوّر ياباني على أرضية بيضاء مائلة إلى الدفء، يستخلص موضوع الصورة وتفاصيلها وملمسها في شكل عضوي ملوّن يساراً ومربّع خطوط هندسية أحادي اللون أسفل اليمين، مرسوماً بتلوين مسطّح بلا خطوط محيطة مع خطوط حبر أحادية وفواصل شبكية بالغة الرقّة، فتُقطع التفاصيل الداخلية بلون الأرضية فوق الكتلة المصمتة في تقابل واضح بين المساحة المصمتة والخطوط المفرّغة؛ وتتبع الدرجة اللونية ألوان الصورة مع التزام سطوع عالٍ وتشبع زاهٍ، حيث ترفع الأرضية الفاتحة تبايناً حاداً بين لون محوري واحد وخطوط سوداء بنقاء وشفافية وإشراق منعش. يقوم التكوين على شبكة متقاطعة مائلة إلى اليمين يتركز فيها الثقل البصري إلى يسار الوسط، وتوازنها على نحو غير متماثل شبكة الخطوط السفلى اليمنى والشريط السفلي ذو الإطار الرفيع، مع هوامش واضحة من الجهات كلها لا يلامس فيها رسم ولا نص أي حافة، وفسحة خيطية دقيقة عند الحافة السفلية فحسب، وتكافؤ تقريبي بين العناصر والفراغ بمسافات رحبة ومن دون أي زخرفة في المساحات الخالية. يمكن كتابة النصوص بأي لغة مع التزام الحروف الصينية المبسطة عند استعمال الصينية: في الخانة العليا اليسرى عنوان مستمد من شيء أو فعل أو مكان محدد في الصورة تقابله في اليمين كلمة إنجليزية مرافقة، وفي الشريط السفلي رقم أرشيفي جديد لكل صورة وتعليق يشبه بطاقة معرض من دون خواطر وجدانية، بحروف تحاكي بطاقة عيّنات وتتكيّف مع مزاج الصورة في جمالية تحريرية حديثة صافية.",
+    "traits": [
+      "بطاقة دليل يابانية على أبيض دافئ",
+      "تلوين مسطّح بلا محيط وتفاصيل مفرّغة",
+      "مربّع خطوط هندسية بالحبر الأحادي",
+      "لون زاهٍ واحد وتباين حاد مع الخط الأسود",
+      "شبكة متقاطعة مائلة لليمين وشريط سفلي",
+      "عنوان بطاقة عيّنات ورقم أرشيفي متجدّد"
+    ],
+    "good": [
+      "عناصر طبيعية واضحة المحيط وغنية بالبنية الداخلية: ثمار تين مقسومة، زهرة سوسن بنفسجية، طائر أزرق على غصن عارٍ، ورقة نبات واضحة العروق",
+      "أدوات يومية وحركات بسيطة ذات هندسة واضحة: سكب القهوة في كوب أزرق، جانبية شخص يحمل مروحة مطوية، إبريق شاي خزفي، مظلة ورقية مفتوحة",
+      "مبانٍ صغيرة وواجهات ومركبات واضحة البنية وزاهية اللون: كوخ أحمر في الثلج، مصاريع بيضاء على جدار أصفر، عربة تلفريك حمراء، دراجة أمام جدار فاتح",
+      "صور مشرقة خالية من الفوضى ينفصل فيها الموضوع عن الخلفية ويبرز فيها لون زاهٍ يسهل تحويله إلى كتلة مسطّحة ومربّع خطوط نظيف"
+    ],
+    "poor": [
+      "الصور المزدحمة بالأشياء المتراكمة أو الحشود أو الخلفيات المشوّشة التي يصعب فيها فصل الموضوع وتفاصيله وبنيته الخطية",
+      "الصور الليلية أو القاتمة التي يُراد فيها الحفاظ على الظلال الثقيلة والتدرجات الواقعية أو إضافة خطوط سوداء حول الأشكال الملوّنة، إذ يلتزم الرسم بتلوين مسطّح فاتح بلا محيط على أرضية دافئة",
+      "طلب ملء الصفحة حتى الحواف، أو إضافة زخارف في الفراغات، أو إلغاء الخطوط الشبكية المتقاطعة والشريط السفلي",
+      "طلب عبارات وجدانية تأملية، أو تكرار الرقم الأرشيفي نفسه في عدة صور، أو كتابة الصينية بالأحرف التقليدية عند اختيار الصينية"
+    ]
+  }
+}
