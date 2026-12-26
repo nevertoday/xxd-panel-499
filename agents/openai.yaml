@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 499"
-  short_description: "平涂线格图鉴：把照片提炼成暖白底上的无轮廓平涂主图与白描线格，排成日式图鉴卡片"
+  short_description: "鲜彩拆细格·无轮廓平涂·博物展签：把照片提炼成暖白底上的无轮廓平涂主图与白描线格，排成日式图鉴卡片"
   default_prompt: "Use $xxd-panel-499 to turn my photo into Flat-Fill Catalogue Grid artwork."

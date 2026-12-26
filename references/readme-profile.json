@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 499｜Flat-Fill Catalogue Grid: keeps the photo and distils its subject, details and textures on warm off-white into a Japanese illustrated-catalogue graphic. An outline-free flat colour-block motif with negative-space details balances a monochrome geometric line square on a right-offset crosshair grid, lifting a vivid photo-derived accent hue and black ink against the pale ground with clean margins and balanced whitespace. Specimen-card type in any language (simplified Chinese when used) pairs a concrete top-left title and English top-right word with a fresh archive number and factual note in the thin-bordered bottom bar. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-499 or asks for a Japanese catalogue graphic, flat-fill specimen card or line-grid poster from a photo.",
-  "short_description": "平涂线格图鉴：把照片提炼成暖白底上的无轮廓平涂主图与白描线格，排成日式图鉴卡片",
+  "short_description": "鲜彩拆细格·无轮廓平涂·博物展签：把照片提炼成暖白底上的无轮廓平涂主图与白描线格，排成日式图鉴卡片",
   "zh-CN": {
-    "name": "平涂线格图鉴",
+    "name": "鲜彩拆细格·无轮廓平涂·博物展签",
+    "old_name": "平涂线格图鉴",
+    "open": "原图还是随手拍的自然照，下半张排成了暖白底图鉴。主图旁切出细线格放局部，底下压着细框展签。",
+    "points": [
+      {
+        "title": "狐狸正走着就被建了档",
+        "text": "红狐正迈步在草里走，右边线格却列了清单。格里用日文标着眼睛、耳朵和脚步。这么冷静的标签贴在活狐狸旁，抓拍就变成了科考记录。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "给路边红花做全套体检",
+        "text": "红虞美人那张，花茎套进圆框放大了细绒毛。花蕊和种子囊也拆成黑白线稿。娇艳的红花和解剖图凑在一处，像把野花请进了实验室。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "版面按左二右一分开，左边画无轮廓平涂。右边切细线格放局部或线描，底边加框写编号。一边是色块，一边是线条，细节再多也不打架。",
+    "trick_prompt": "暖白底非对称排版，左侧三分之二画无轮廓平涂主体，右侧切细线格放局部或黑白线描，底边加细框写编号。",
+    "when": "有细节值得拆开看的照片：羽毛鲜艳的鸟、带花纹的鱼、沾着水珠的叶子。",
     "tagline": "把照片提炼成暖白底上的无轮廓平涂主图与白描线格，配偏右十字栏线排成日式图鉴。",
     "look": "上半留着原照片，拍摄时的真实风貌、细节和现场光影都保持不变。下半换成暖白底色上的日式图鉴插画：从照片里提炼主体、细部与纹理，概括为左方的有机色块主图与右下的单色几何线格，用无轮廓平涂、白描墨线与极细栏线绘制，让细部以底色留空叠压在实块之上，成实面与虚线的清晰对置；色相随照片而变，锁定高调鲜亮纯度，由浅底衬出单一限色与黑线的鲜明对比，洁净通透、明朗清新。版面以偏右十字网格为骨，重心落在偏左中段，由右下线格和细框底栏配重成非对称均衡，四周留出清楚页边距、图文不碰画边，下边只留极窄一线，下半图文与留白大致相当且疏朗留隙，空白处不添任何装饰。文字不限语种，用到中文时一律用简体：左上栏排取自照片具体物件、动作或地点的标题，右上并排英文词作陪衬，细框底栏排每张另起的档案编号与展签注释、不写感悟，字像标本卡上的字并随照片气质变化，透出清雅的现代编辑气息。",
     "traits": [
